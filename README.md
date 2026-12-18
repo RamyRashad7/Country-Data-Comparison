@@ -1,43 +1,82 @@
-# Country Data Comparison Project
+# 🌍 Country Data Comparison Project
 
-## Project Overview
-This project focuses on comparing country data using Tableau. It uses various indicators to explore differences between countries in economic, demographic, and infrastructure-related aspects.
+A data analysis and visualization project using Tableau to explore and compare countries based on economic, demographic, and infrastructure indicators.
 
-## Project Files
+## 📌 Project Overview
 
-- `Country_Data_Comparison_Project.twbx`: The Tableau packaged workbook containing the project visualizations and workbook data.
-- `Country_Data_Comparison_Clean.csv`: The cleaned dataset used for country data analysis.
+This project aims to analyze and compare data across different countries using interactive Tableau visualizations.
 
-## Dataset Information
+It provides insights into global differences in population, economic performance, living standards, and infrastructure.
 
-The dataset contains 263 records and 45 columns, covering different country indicators, including:
+## 🎯 Project Objectives
+
+- Compare countries using different statistical indicators.
+- Explore economic and demographic differences.
+- Analyze population and infrastructure data.
+- Present data insights through visualizations.
+- Support data-driven comparisons between countries.
+
+## 📊 Dataset Information
+
+The cleaned dataset contains **263 records and 45 columns**, covering various country indicators, including:
 
 - Population
 - GDP
-- GDP per capita
-- Birth and death rates
-- Life expectancy
-- Inflation rate
-- Unemployment rate
-- Electricity consumption and production
-- Internet users
+- GDP per Capita
+- Birth Rate and Death Rate
+- Life Expectancy
+- Inflation Rate
+- Unemployment Rate
+- Electricity Consumption and Production
+- Internet Users
 
-## Tools Used
+## 🛠️ Tools & Technologies
 
-- Tableau
-- CSV Dataset
-- Git and GitHub
+- **Tableau:** Data visualization and analysis.
+- **CSV:** Dataset storage and processing.
+- **Git:** Version control.
+- **GitHub:** Project hosting and sharing.
 
-## How to Use
+## 📁 Project Structure
 
-1. Download or clone this repository.
-2. Open `Country_Data_Comparison_Project.twbx` using Tableau Desktop.
-3. Explore the visualizations and compare country indicators.
+```text
+Country-Data-Comparison/
+│
+├── data/
+│   └── Country_Data_Comparison_Clean.csv
+│
+├── tableau/
+│   └── Country_Data_Comparison_Project.twbx
+│
+├── screenshots/
+│   └── dashboard-overview.png
+│
+└── README.md
+```
 
-## Data Source
+## 🖼️ Project Preview
 
-The project uses the cleaned country dataset included in this repository.
+![Country Data Comparison Dashboard](screenshots/dashboard-overview.png)
 
-## Project Type
+## 🚀 How to Run the Project
 
-Data Analysis and Visualization
+1. Clone or download this repository.
+2. Open the `tableau` folder.
+3. Open `Country_Data_Comparison_Project.twbx` using Tableau Desktop.
+4. Explore the available visualizations and country comparisons.
+
+## 📂 Dataset Access
+
+The cleaned dataset is available in the `data` folder:
+
+`Country_Data_Comparison_Clean.csv`
+
+## 👨‍💻 Author
+
+**Ramy Rashad**
+
+GitHub: [@RamyRashad7](https://github.com/RamyRashad7)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
